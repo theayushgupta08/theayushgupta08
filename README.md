@@ -25,5 +25,5 @@ Software Engineer focused on **backend systems, full-stack web applications, and
 
 ### Connect
 - **Email:** [mrayushg08@gmail.com](mailto:mrayushg08@gmail.com)
-- **LinkedIn:** [linkedin.com/in/theayushgupta08]([https://linkedin.com/in/theayushgupta08])
-- **Portfolio:** [theayushgupta08.vercel.app/]([https://theayushgupta08.vercel.app/])
+- **LinkedIn:** [linkedin.com/in/theayushgupta08/](https://linkedin.com/in/theayushgupta08)
+- **Portfolio:** [theayushgupta08.vercel.app/](https://theayushgupta08.vercel.app/)
