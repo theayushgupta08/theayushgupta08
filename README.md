@@ -24,6 +24,6 @@ Software Engineer focused on **backend systems, full-stack web applications, and
 - **[ncm-services](https://github.com/theayushgupta08/ncm-services)** — Production e-invoicing web app with PDF export built for New Calcutta Motors.
 
 ### Connect
-- **Email:** [mraayushgupta08@gmail.com](mailto:mraayushgupta08@gmail.com)
+- **Email:** [mrayushg08@gmail.com](mailto:mrayushg08@gmail.com)
 - **LinkedIn:** [linkedin.com/in/theayushgupta08]([LINKEDIN_URL])
 - **Portfolio:** [https://theayushgupta08.vercel.app/]([PORTFOLIO_URL])
